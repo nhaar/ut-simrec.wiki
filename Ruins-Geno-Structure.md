@@ -19,7 +19,7 @@ Inside the brackets, a number with colon means it happens only a number of times
 ```C#
 {def: frogskip-save
 EITHER 0
-OR not_frogskip - frogskip)
+OR not-frogskip - frogskip)
 }
 
 {def: first-half-encounter
@@ -63,7 +63,7 @@ ruins-hallway
 ruins-leaf-pile
 {steps*}
 {blcon}
-{encounter}
+{first-half-encounter}
 leaf-pile-transition
 
 // kills 2-11 in the first half
