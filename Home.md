@@ -1,10 +1,8 @@
 # Development progress and plans
 
-So far, the programs only have been developed up to Ruins (in Genocide). Before expanding to the rest of the game
-(and possibly for categories besides Genocide), the following are desired:
+Plans for the recorder:
 
-* Possibly set up a declarative system for defining the stages in the recording, since they follow patterns. Then
-expanding would be simpler
+* Make it as user friendly as possible to record the segments
 * Not sure if UTMT can let the script be split into different files, would ease organization if possible
 
 Plans for the simulator:
